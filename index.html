@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="af">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carla &amp; Barry · 6 Maart 2027</title>
+  <meta name="description" content="Carla &amp; Barry se bruilof · 6 Maart 2027 · Spitzkop Kampering, Moordenaarskaroo">
+  <meta property="og:title" content="Carla &amp; Barry · 6 Maart 2027">
+  <meta property="og:description" content="Ons gaan makietie in die Karoo · Spitzkop Kampering">
+  <meta name="theme-color" content="#f5ebdd">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<!-- ================= SVG artwork sprite ================= -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- Botanical artwork is drawn as single ink lines to match the line
+         drawing of Carla & Barry (assets/carla_horse_photo.jpeg).
+         .art-line = stroke only; .art-solid = stroke filled with the
+         background colour (--art-bg) so front petals hide the ones behind. -->
+
+    <!-- King protea, stem base at bottom centre -->
+    <symbol id="protea" viewBox="0 0 200 240">
+      <path class="art-line" d="M100 196 C99 212 101 226 100 240"/>
+      <g class="art-solid">
+        <path transform="translate(100 196) rotate(-66)" d="M0 0 C-20 -35 -18 -88 0 -118 C18 -88 20 -35 0 0Z"/>
+        <path transform="translate(100 196) rotate(-46)" d="M0 0 C-20 -35 -18 -88 0 -122 C18 -88 20 -35 0 0Z"/>
+        <path transform="translate(100 196) rotate(-26)" d="M0 0 C-20 -35 -18 -88 0 -126 C18 -88 20 -35 0 0Z"/>
+        <path transform="translate(100 196) rotate(26)" d="M0 0 C-20 -35 -18 -88 0 -126 C18 -88 20 -35 0 0Z"/>
+        <path transform="translate(100 196) rotate(46)" d="M0 0 C-20 -35 -18 -88 0 -122 C18 -88 20 -35 0 0Z"/>
+        <path transform="translate(100 196) rotate(66)" d="M0 0 C-20 -35 -18 -88 0 -118 C18 -88 20 -35 0 0Z"/>
+      </g>
+      <ellipse class="art-solid" cx="100" cy="102" rx="46" ry="42"/>
+      <g class="art-line" transform="translate(100 102)" opacity=".55">
+        <path d="M0 -10 V-34"/><path transform="rotate(-30)" d="M0 -12 V-36"/><path transform="rotate(30)" d="M0 -12 V-36"/>
+        <path transform="rotate(-60)" d="M0 -16 V-36"/><path transform="rotate(60)" d="M0 -16 V-36"/>
+        <path transform="rotate(-15)" d="M0 -22 V-38"/><path transform="rotate(15)" d="M0 -22 V-38"/>
+        <path transform="rotate(-45)" d="M0 -22 V-38"/><path transform="rotate(45)" d="M0 -22 V-38"/>
+      </g>
+      <g class="art-solid">
+        <path transform="translate(100 200) rotate(-54)" d="M0 0 C-17 -28 -16 -70 0 -98 C16 -70 17 -28 0 0Z"/>
+        <path transform="translate(100 200) rotate(-32)" d="M0 0 C-17 -28 -16 -70 0 -100 C16 -70 17 -28 0 0Z"/>
+        <path transform="translate(100 200) rotate(-11)" d="M0 0 C-17 -28 -16 -70 0 -102 C16 -70 17 -28 0 0Z"/>
+        <path transform="translate(100 200) rotate(11)" d="M0 0 C-17 -28 -16 -70 0 -102 C16 -70 17 -28 0 0Z"/>
+        <path transform="translate(100 200) rotate(32)" d="M0 0 C-17 -28 -16 -70 0 -100 C16 -70 17 -28 0 0Z"/>
+        <path transform="translate(100 200) rotate(54)" d="M0 0 C-17 -28 -16 -70 0 -98 C16 -70 17 -28 0 0Z"/>
+      </g>
+      <g class="art-solid">
+        <path transform="translate(100 204) rotate(-24)" d="M0 0 C-14 -22 -13 -54 0 -76 C13 -54 14 -22 0 0Z"/>
+        <path transform="translate(100 204)" d="M0 0 C-14 -22 -13 -54 0 -80 C13 -54 14 -22 0 0Z"/>
+        <path transform="translate(100 204) rotate(24)" d="M0 0 C-14 -22 -13 -54 0 -76 C13 -54 14 -22 0 0Z"/>
+      </g>
+      <g class="art-line" opacity=".45">
+        <path transform="translate(100 204) rotate(-24)" d="M0 -10 V-50"/>
+        <path transform="translate(100 204)" d="M0 -10 V-56"/>
+        <path transform="translate(100 204) rotate(24)" d="M0 -10 V-50"/>
+      </g>
+    </symbol>
+
+    <!-- Strawflower / daisy head: petal loops around a seeded centre -->
+    <symbol id="bloom" viewBox="-50 -50 100 100">
+      <g class="art-line">
+        <path d="M0 -12 C-9 -20 -8 -40 0 -46 C8 -40 9 -20 0 -12"/>
+        <path transform="rotate(30)" d="M0 -12 C-9 -20 -8 -40 0 -46 C8 -40 9 -20 0 -12"/>
+        <path transform="rotate(60)" d="M0 -12 C-9 -20 -8 -40 0 -46 C8 -40 9 -20 0 -12"/>
+        <path transform="rotate(90)" d="M0 -12 C-9 -20 -8 -40 0 -46 C8 -40 9 -20 0 -12"/>
+        <path transform="rotate(120)" d="M0 -12 C-9 -20 -8 -40 0 -46 C8 -40 9 -20 0 -12"/>
+        <path transform="rotate(150)" d="M0 -12 C-9 -20 -8 -40 0 -46 C8 -40 9 -20 0 -12"/>
+        <path transform="rotate(180)" d="M0 -12 C-9 -20 -8 -40 0 -46 C8 -40 9 -20 0 -12"/>
+        <path transform="rotate(210)" d="M0 -12 C-9 -20 -8 -40 0 -46 C8 -40 9 -20 0 -12"/>
+        <path transform="rotate(240)" d="M0 -12 C-9 -20 -8 -40 0 -46 C8 -40 9 -20 0 -12"/>
+        <path transform="rotate(270)" d="M0 -12 C-9 -20 -8 -40 0 -46 C8 -40 9 -20 0 -12"/>
+        <path transform="rotate(300)" d="M0 -12 C-9 -20 -8 -40 0 -46 C8 -40 9 -20 0 -12"/>
+        <path transform="rotate(330)" d="M0 -12 C-9 -20 -8 -40 0 -46 C8 -40 9 -20 0 -12"/>
+        <circle r="10"/>
+        <circle cx="-3" cy="-3" r="1"/><circle cx="3" cy="-2" r="1"/><circle cx="0" cy="3" r="1"/>
+      </g>
+    </symbol>
+
+    <!-- Simpler 8-petal bloom for the small section ornaments -->
+    <symbol id="bloom-sm" viewBox="-50 -50 100 100">
+      <g class="art-line">
+        <path d="M0 -14 C-12 -22 -10 -40 0 -46 C10 -40 12 -22 0 -14"/>
+        <path transform="rotate(45)" d="M0 -14 C-12 -22 -10 -40 0 -46 C10 -40 12 -22 0 -14"/>
+        <path transform="rotate(90)" d="M0 -14 C-12 -22 -10 -40 0 -46 C10 -40 12 -22 0 -14"/>
+        <path transform="rotate(135)" d="M0 -14 C-12 -22 -10 -40 0 -46 C10 -40 12 -22 0 -14"/>
+        <path transform="rotate(180)" d="M0 -14 C-12 -22 -10 -40 0 -46 C10 -40 12 -22 0 -14"/>
+        <path transform="rotate(225)" d="M0 -14 C-12 -22 -10 -40 0 -46 C10 -40 12 -22 0 -14"/>
+        <path transform="rotate(270)" d="M0 -14 C-12 -22 -10 -40 0 -46 C10 -40 12 -22 0 -14"/>
+        <path transform="rotate(315)" d="M0 -14 C-12 -22 -10 -40 0 -46 C10 -40 12 -22 0 -14"/>
+        <circle r="9"/>
+      </g>
+    </symbol>
+
+    <!-- Leafy sprig, base at bottom centre -->
+    <symbol id="sprig" viewBox="0 0 80 220">
+      <g class="art-line">
+        <path d="M40 220 C37 160 44 100 40 12"/>
+        <ellipse cx="30" cy="186" rx="7" ry="19" transform="rotate(-42 30 186)"/>
+        <ellipse cx="50" cy="160" rx="7" ry="19" transform="rotate(42 50 160)"/>
+        <ellipse cx="31" cy="132" rx="7" ry="18" transform="rotate(-42 31 132)"/>
+        <ellipse cx="50" cy="104" rx="7" ry="18" transform="rotate(42 50 104)"/>
+        <ellipse cx="32" cy="76" rx="6.5" ry="16" transform="rotate(-40 32 76)"/>
+        <ellipse cx="48" cy="50" rx="6" ry="15" transform="rotate(40 48 50)"/>
+        <ellipse cx="40" cy="16" rx="6" ry="15"/>
+      </g>
+    </symbol>
+
+    <!-- Dry grass / wheat stalk, base at bottom centre -->
+    <symbol id="grass" viewBox="0 0 40 240">
+      <g class="art-line" opacity=".7">
+        <path d="M20 240 C19 170 22 100 20 18"/>
+        <ellipse cx="20" cy="16" rx="2.8" ry="7"/>
+        <ellipse cx="16" cy="30" rx="2.6" ry="7" transform="rotate(-28 16 30)"/>
+        <ellipse cx="24" cy="38" rx="2.6" ry="7" transform="rotate(28 24 38)"/>
+        <ellipse cx="16" cy="48" rx="2.6" ry="7" transform="rotate(-28 16 48)"/>
+        <ellipse cx="24" cy="56" rx="2.6" ry="7" transform="rotate(28 24 56)"/>
+        <ellipse cx="16" cy="66" rx="2.6" ry="7" transform="rotate(-28 16 66)"/>
+        <ellipse cx="24" cy="74" rx="2.6" ry="7" transform="rotate(28 24 74)"/>
+        <ellipse cx="16.5" cy="84" rx="2.4" ry="6" transform="rotate(-28 16.5 84)"/>
+      </g>
+    </symbol>
+
+    <!-- Bouquet that grows out of the top-left corner (origin) -->
+    <symbol id="corner" viewBox="0 0 520 520">
+      <use href="#grass" x="-70" y="-420" width="70" height="420" transform="rotate(98)"/>
+      <use href="#grass" x="-63" y="-380" width="63" height="380" transform="rotate(113)"/>
+      <use href="#grass" x="-77" y="-460" width="77" height="460" transform="rotate(128)"/>
+      <use href="#grass" x="-67" y="-400" width="67" height="400" transform="rotate(146)"/>
+      <use href="#grass" x="-73" y="-440" width="73" height="440" transform="rotate(161)"/>
+      <use href="#grass" x="-63" y="-380" width="63" height="380" transform="rotate(176)"/>
+      <use href="#sprig" x="-55" y="-300" width="109" height="300" transform="rotate(92)"/>
+      <use href="#sprig" x="-58" y="-320" width="116" height="320" transform="rotate(156)"/>
+      <use href="#sprig" x="-62" y="-340" width="124" height="340" transform="rotate(120)"/>
+      <use href="#sprig" x="-55" y="-300" width="109" height="300" transform="rotate(178)"/>
+      <use href="#sprig" x="-35" y="-190" width="69" height="190" transform="rotate(138)"/>
+      <g class="art-line">
+        <path transform="rotate(108)" d="M0 0 Q 12 -150 0 -272"/>
+        <path transform="rotate(160)" d="M0 0 Q -10 -140 0 -266"/>
+        <path transform="rotate(136)" d="M0 0 Q 10 -180 0 -340"/>
+        <path transform="rotate(93)" d="M0 0 Q 8 -190 0 -362"/>
+        <path transform="rotate(176)" d="M0 0 Q -8 -180 0 -338"/>
+        <path transform="rotate(103)" d="M0 0 V-170"/>
+        <path transform="rotate(166)" d="M0 0 V-150"/>
+      </g>
+      <use href="#bloom" x="-30" y="-302" width="60" height="60" transform="rotate(108)"/>
+      <use href="#bloom" x="-26" y="-292" width="52" height="52" transform="rotate(160)"/>
+      <use href="#bloom" x="-22" y="-362" width="44" height="44" transform="rotate(136)"/>
+      <use href="#bloom" x="-20" y="-382" width="40" height="40" transform="rotate(93)"/>
+      <use href="#bloom" x="-23" y="-361" width="46" height="46" transform="rotate(176)"/>
+      <use href="#protea" x="-96" y="-396" width="192" height="230" transform="rotate(103)"/>
+      <use href="#protea" x="-79" y="-340" width="158" height="190" transform="rotate(166)"/>
+      <use href="#protea" x="-125" y="-300" width="250" height="300" transform="rotate(135)"/>
+    </symbol>
+
+    <!-- Karoo landscape (line art): koppies, ground, track, windmill and bossies.
+         The hero version masks a gap in the lines where the riders drawing
+         stands; the footer version has no riders, so it has no gap. -->
+      <linearGradient id="ridge-gap" gradientUnits="userSpaceOnUse" x1="580" x2="860" y1="0" y2="0">
+        <stop offset="0" stop-color="#fff"/><stop offset="0.25" stop-color="#000"/>
+        <stop offset="0.75" stop-color="#000"/><stop offset="1" stop-color="#fff"/>
+      </linearGradient>
+      <mask id="ridge-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="300">
+        <rect width="1440" height="300" fill="url(#ridge-gap)"/>
+      </mask>
+    <g id="land-lines" fill="none" stroke="#3d2f27" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Koppies -->
+      <path stroke-width="1.1" opacity="0.45" vector-effect="non-scaling-stroke" d="M0 150 C120 140 160 112 230 110 C300 108 330 126 400 118 C460 112 470 94 540 93 C610 92 620 116 700 116 C760 116 770 90 850 90 C930 90 940 116 1010 112 C1070 108 1080 96 1150 98 C1220 100 1230 116 1290 108 C1340 100 1360 90 1440 104"/>
+      <path stroke-width="1.4" opacity="0.75" vector-effect="non-scaling-stroke" d="M0 200 C80 192 100 162 190 160 C260 158 280 184 360 184 C420 184 440 142 520 140 C590 138 600 176 680 180 C760 184 820 170 860 150 C880 128 895 112 905 112 C918 112 930 130 950 152 C980 172 1040 172 1100 166 C1140 160 1150 136 1220 134 C1280 132 1300 170 1440 172"/>
+      <!-- Ground: far edge of the plain and a fainter foreground swell -->
+      <path stroke-width="1.4" opacity="0.75" vector-effect="non-scaling-stroke" d="M0 232 C200 216 400 228 600 222 C800 214 1000 230 1200 220 C1300 215 1380 222 1440 218"/>
+      <path stroke-width="1.1" opacity="0.4" vector-effect="non-scaling-stroke" d="M0 268 C300 256 600 270 900 260 C1100 253 1300 264 1440 258"/>
+      <!-- Farm track running back towards the koppies -->
+      <path stroke-width="1.1" opacity="0.55" vector-effect="non-scaling-stroke" d="M540 300 C600 268 680 250 750 244 C830 237 890 235 950 231"/>
+      <path stroke-width="1.1" opacity="0.55" vector-effect="non-scaling-stroke" d="M600 300 C650 274 720 258 780 252 C850 245 905 240 958 233"/>
+    </g>
+    <g id="land-props" fill="none" stroke="#3d2f27" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Windmill -->
+      <g stroke-width="1.3" opacity="0.75">
+        <path vector-effect="non-scaling-stroke" d="M1198 158 L1188 226 M1198 158 L1208 226 M1191 202 H1205 M1193 184 H1203 M1189 220 L1206 204 M1207 220 L1190 204"/>
+        <circle vector-effect="non-scaling-stroke" cx="1198" cy="154" r="15"/>
+        <path vector-effect="non-scaling-stroke" d="M1198 139 V169 M1183 154 H1213 M1187.4 143.4 L1208.6 164.6 M1208.6 143.4 L1187.4 164.6"/>
+        <path vector-effect="non-scaling-stroke" d="M1198 154 H1226 L1232 146 V162 L1226 154"/>
+      </g>
+      <!-- Karoo bossies: small looping tufts -->
+      <g stroke-width="1.1" opacity="0.6">
+        <path vector-effect="non-scaling-stroke" d="M104 240 C104 230 114 228 118 233 C121 226 132 227 133 236 C138 233 144 237 142 241"/>
+        <path vector-effect="non-scaling-stroke" d="M320 234 C320 227 328 225 331 230 C334 225 341 228 340 234"/>
+        <path vector-effect="non-scaling-stroke" d="M454 246 C453 236 464 233 469 239 C473 231 486 233 486 246"/>
+        <path vector-effect="non-scaling-stroke" d="M998 241 C998 233 1007 231 1010 236 C1014 230 1023 233 1022 241"/>
+        <path vector-effect="non-scaling-stroke" d="M1286 238 C1286 229 1296 227 1300 232 C1304 226 1314 228 1314 235 C1319 232 1326 236 1324 240"/>
+        <path vector-effect="non-scaling-stroke" d="M220 274 C219 263 232 260 238 266 C243 258 258 261 260 274"/>
+        <path vector-effect="non-scaling-stroke" d="M366 285 C366 277 375 275 379 280 C383 274 393 277 393 285"/>
+        <path vector-effect="non-scaling-stroke" d="M1062 280 C1061 270 1073 267 1079 273 C1084 266 1098 268 1098 280"/>
+        <path vector-effect="non-scaling-stroke" d="M1374 276 C1374 267 1385 264 1390 270 C1395 264 1407 267 1406 276"/>
+        <path vector-effect="non-scaling-stroke" d="M48 283 C48 276 56 274 60 278 C63 273 72 276 72 283"/>
+      </g>
+    </g>
+    <symbol id="landscape" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice">
+      <use href="#land-lines" mask="url(#ridge-mask)"/>
+      <use href="#land-props"/>
+    </symbol>
+    <symbol id="landscape-plain" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice">
+      <use href="#land-lines"/>
+      <use href="#land-props"/>
+    </symbol>
+
+    <!-- Line-art icons (stroke follows currentColor) -->
+    <symbol id="i-horseshoe" viewBox="0 0 48 48"><path d="M15 9 C7 17 7 33 16 39 C20 41.5 28 41.5 32 39 C41 33 41 17 33 9"/><path d="M19 11 C13 18 13 31 20 35 C22.5 36.5 25.5 36.5 28 35 C35 31 35 18 29 11"/><path d="M14 9 H19 M29 9 H34"/><g fill="currentColor" stroke="none"><circle cx="12.6" cy="20" r="1.2"/><circle cx="12.4" cy="28" r="1.2"/><circle cx="35.4" cy="20" r="1.2"/><circle cx="35.6" cy="28" r="1.2"/></g></symbol>
+    <symbol id="i-rings" viewBox="0 0 48 48"><circle cx="18" cy="30" r="10"/><circle cx="30" cy="30" r="10"/><path d="M30 20 L25 14 L27.5 10.5 H32.5 L35 14 Z M25 14 H35"/></symbol>
+    <symbol id="i-glasses" viewBox="0 0 48 48"><path d="M10 12 H20 C20 20 18.5 25 15 25 S10 20 10 12Z M15 25 V38 M10 38 H20"/><path d="M28 12 H38 C38 20 36.5 25 33 25 S28 20 28 12Z M33 25 V38 M28 38 H38"/><path d="M24 4 V8 M20 5.5 L21.5 8 M28 5.5 L26.5 8"/></symbol>
+    <symbol id="i-dinner" viewBox="0 0 48 48"><circle cx="24" cy="25" r="11"/><circle cx="24" cy="25" r="7"/><path d="M7 11 V18 A2 2 0 0 0 11 18 V11 M9 18 V39"/><path d="M41 11 C38 14 38 21 41 23 V39"/></symbol>
+    <symbol id="i-music" viewBox="0 0 48 48"><path d="M18 34 V12 L36 8 V30"/><path d="M18 17 L36 13"/><circle cx="14" cy="34" r="4"/><circle cx="32" cy="30" r="4"/></symbol>
+    <symbol id="i-cup" viewBox="0 0 48 48"><path d="M10 20 H32 V28 A9 9 0 0 1 23 37 H19 A9 9 0 0 1 10 28Z"/><path d="M32 23 H35 A4 4 0 0 1 35 31 H32"/><path d="M8 41 H36"/><path d="M17 8 C15 11 19 13 17 16 M24 8 C22 11 26 13 24 16"/></symbol>
+    <symbol id="i-fire" viewBox="0 0 48 48"><path d="M24 5 C27 12 34 16 34 25 A10 10 0 0 1 14 25 C14 20 17 17 19 13 C20 17 21.5 19 24 20 C22.5 15 22.5 10 24 5Z"/><path d="M24 33 A4 4 0 0 1 20 29 C20 26.5 22 25 23 23 C24.5 25.5 28 26.5 28 29 A4 4 0 0 1 24 33Z"/><path d="M8 40 H40 M12 44 L16 40 M36 44 L32 40"/></symbol>
+    <symbol id="i-pan" viewBox="0 0 48 48"><circle cx="20" cy="26" r="13"/><path d="M33 26 H45"/><path d="M14 22 C12 26 14 31 19 31 C21 33 26 32 26 28 C28 25 26 20 22 21 C20 18 15 19 14 22Z"/><circle cx="20" cy="26" r="3" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 48 48"><path d="M24 42 C16 32 11 25 11 18 A13 13 0 0 1 37 18 C37 25 32 32 24 42Z"/><circle cx="24" cy="18" r="5"/></symbol>
+    <symbol id="i-house" viewBox="0 0 48 48"><path d="M7 22 L24 9 L41 22"/><path d="M11 19 V39 H37 V19"/><path d="M20 39 V28 H28 V39"/><path d="M32 13 V8 H36 V16"/><path d="M4 39 H44"/></symbol>
+    <symbol id="i-belltent" viewBox="0 0 48 48"><path d="M24 4 V10 M24 4 L29 5.5 L24 7"/><path d="M24 10 C21 18 13 30 7 38 H41 C35 30 27 18 24 10Z"/><path d="M24 38 V24 L19 38"/><path d="M3 38 H45"/></symbol>
+    <symbol id="i-tent" viewBox="0 0 48 48"><path d="M6 38 L24 10 L42 38Z"/><path d="M17 38 L24 25 L31 38"/><path d="M24 10 L21 5 M24 10 L27 5"/><path d="M2 38 H46"/><path d="M38 9 L39 11.5 L41.5 12.5 L39 13.5 L38 16 L37 13.5 L34.5 12.5 L37 11.5Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-shoe" viewBox="0 0 48 48"><path d="M6 34 C12 34 17 30 21 25 C23 23 26 23 27 26 C29 30 34 31 39 31 C42 31 43 33 43 35 V37 H6Z"/><path d="M6 37 V34"/><path d="M27 26 L31 22"/></symbol>
+    <symbol id="i-jacket" viewBox="0 0 48 48"><path d="M17 8 L24 16 L31 8 L40 12 L43 40 H34 V26"/><path d="M17 8 L8 12 L5 40 H14 V26"/><path d="M24 16 V40 M14 40 H34"/><path d="M28 30 H31"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 48 48"><circle cx="24" cy="24" r="8"/><path d="M24 6 V11 M24 37 V42 M6 24 H11 M37 24 H42 M11.3 11.3 L14.8 14.8 M33.2 33.2 L36.7 36.7 M11.3 36.7 L14.8 33.2 M33.2 14.8 L36.7 11.3"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 48 48"><path d="M24 7 A17 17 0 0 0 9.4 32.6 L7 41 L15.6 38.7 A17 17 0 1 0 24 7Z"/><path d="M18 18 C18 24 23 30 30 30 L32 27 L28 25 L26.5 26.5 C24 25.5 22.5 24 21.5 21.5 L23 20 L21 16Z"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 48 48"><path d="M24 17 C20 14 12 14 10 22 C8 30 13 40 19 41 C21 41.3 22 40 24 40 S27 41.3 29 41 C35 40 40 30 38 22 C36 14 28 14 24 17Z"/><path d="M24 17 C24 13 25 10 28 8"/><path d="M25 13 C27 9 32 9 34 11 C32 14 28 15 25 13Z"/></symbol>
+    <symbol id="i-carrot" viewBox="0 0 48 48"><path d="M30 15 C33 18 33 21 31 23 L13 41 C11 42 9 40 10 38 L22 16 C24 14 27 13 30 15Z"/><path d="M30 15 C31 11 34 8 38 7 M31 16 C34 14 38 14 41 16 M29 14 C28 11 29 8 31 5"/><path d="M19 25 L22 27 M15 32 L18 34 M24 21 L26 22.5"/></symbol>
+    <symbol id="i-protea" viewBox="0 0 48 48"><path d="M24 42 V30"/><path d="M13 19 C13 25 18 30 24 30 S35 25 35 19"/><path d="M13 19 L16 9 L20 17 L24 5 L28 17 L32 9 L35 19"/><path d="M24 30 C21 33 17 34 14 33 M24 34 C27 37 31 37 33 36"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main" data-i18n="skip">Gaan na inhoud</a>
+
+<!-- ================= Header ================= -->
+<header class="site-header" id="top">
+  <div class="nav-inner">
+    <a href="#top" class="monogram" aria-label="Carla &amp; Barry">C<span>&amp;</span>B</a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Hoofnavigasie">
+      <ul>
+        <li data-feature="story" hidden><a href="#story" data-i18n="nav.story">Ons storie</a></li>
+        <li><a href="#programme" data-i18n="nav.programme">Program</a></li>
+        <li><a href="#venue" data-i18n="nav.venue">Die plek</a></li>
+        <li><a href="#stay" data-i18n="nav.stay">Verblyf</a></li>
+        <li><a href="#dress" data-i18n="nav.dress">Kleredrag</a></li>
+        <li><a href="#faq" data-i18n="nav.faq">Vrae</a></li>
+        <li><a href="#rsvp" class="nav-rsvp" data-i18n="nav.rsvp">RSVP</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <div class="lang-toggle" role="group" data-i18n-aria="nav.lang" aria-label="Kies taal">
+        <button type="button" data-lang="af" aria-pressed="true">AF</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-bars" aria-hidden="true"></span>
+        <span data-i18n="nav.menu">Menu</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= Hero ================= -->
+  <section class="hero" aria-labelledby="hero-names">
+    <div class="hero-photo" aria-hidden="true"></div>
+    <svg class="hero-corner hero-corner--tl" aria-hidden="true"><use href="#corner"/></svg>
+    <svg class="hero-landscape" aria-hidden="true"><use href="#landscape" width="100%" height="100%"/></svg>
+
+    <div class="hero-content">
+      <h1 class="hero-names" id="hero-names">
+        <span class="hero-name hero-name--1">Carla</span>
+        <span class="hero-and" data-i18n="hero.en">en</span>
+        <span class="hero-name hero-name--2">Barry</span>
+      </h1>
+      <p class="hero-wedding"><span data-i18n="hero.wedding">Bruilof</span></p>
+
+      <p class="hero-save" data-i18n="hero.save">Bêre hierdie datum</p>
+      <p class="hero-date" data-i18n="hero.date">6 Maart 2027</p>
+      <p class="hero-tagline">
+        <span data-i18n="hero.tagline1">Ons gaan makietie</span><br>
+        <span data-i18n="hero.tagline2">in die Karoo</span>
+      </p>
+      <p class="hero-venue">
+        <span>Spitzkop Kampering</span>
+        <span>Moordenaarskaroo</span>
+      </p>
+
+      <div class="countdown" aria-live="off">
+        <div class="cd-unit"><span class="cd-num" data-cd="days">--</span><span class="cd-label" data-i18n="cd.days">Dae</span></div>
+        <div class="cd-unit"><span class="cd-num" data-cd="hours">--</span><span class="cd-label" data-i18n="cd.hours">Ure</span></div>
+        <div class="cd-unit"><span class="cd-num" data-cd="minutes">--</span><span class="cd-label" data-i18n="cd.minutes">Minute</span></div>
+        <div class="cd-unit"><span class="cd-num" data-cd="seconds">--</span><span class="cd-label" data-i18n="cd.seconds">Sekondes</span></div>
+      </div>
+      <p class="countdown-done" hidden data-i18n="cd.done">Vandag is die dag!</p>
+
+      <div class="hero-actions">
+        <a class="btn btn--solid" href="#rsvp" data-i18n="nav.rsvp">RSVP</a>
+        <a class="btn" href="#welcome" data-i18n="hero.details">Die besonderhede</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Welcome ================= -->
+  <section class="section" id="welcome">
+    <div class="container narrow center reveal">
+      <p class="eyebrow" data-i18n="welcome.eyebrow">Welkom</p>
+      <h2 class="section-title" data-i18n="welcome.title">Kom kuier saam</h2>
+      <p class="lead" data-i18n="welcome.body"></p>
+      <p class="signoff" data-i18n="welcome.sign">Liefde, Carla &amp; Barry</p>
+      <div class="motif-row" aria-hidden="true">
+        <svg class="icon"><use href="#i-horseshoe"/></svg>
+        <svg class="icon"><use href="#i-protea"/></svg>
+        <svg class="icon"><use href="#i-apple"/></svg>
+        <svg class="icon"><use href="#i-carrot"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Our story (hidden until approved; see config.js showStory) ================= -->
+  <section class="section section--band" id="story" hidden>
+    <div class="container narrow center reveal">
+      <p class="eyebrow" data-i18n="story.eyebrow">Ons storie</p>
+      <h2 class="section-title" data-i18n="story.title">Hoe dit begin het</h2>
+      <p class="lead" data-i18n="story.body">Kom binnekort…</p>
+    </div>
+  </section>
+
+  <!-- ================= Programme ================= -->
+  <section class="section section--band" id="programme">
+    <div class="container reveal">
+      <header class="section-head">
+        <p class="eyebrow" data-i18n="prog.eyebrow">Die dag</p>
+        <h2 class="section-title" data-i18n="prog.title">Program</h2>
+        <div class="ornament" aria-hidden="true"><svg><use href="#bloom-sm"/></svg></div>
+        <p class="tag tag--dashed" data-i18n="prog.note">Voorlopige program – tye kan nog verander</p>
+      </header>
+
+      <h3 class="day-label" data-i18n="prog.day0">Vrydag · 5 Maart 2027</h3>
+      <ol class="timeline">
+        <li><time data-i18n="prog.p0.time">Aand</time><span class="tl-icon"><svg class="icon"><use href="#i-fire"/></svg></span><div><h4 data-i18n="prog.p0.t"></h4><p data-i18n="prog.p0.d"></p></div></li>
+      </ol>
+
+      <h3 class="day-label" data-i18n="prog.day1">Saterdag · 6 Maart 2027</h3>
+      <ol class="timeline">
+        <li><time>14:30</time><span class="tl-icon"><svg class="icon"><use href="#i-horseshoe"/></svg></span><div><h4 data-i18n="prog.p1.t"></h4><p data-i18n="prog.p1.d"></p></div></li>
+        <li><time>15:30</time><span class="tl-icon"><svg class="icon"><use href="#i-rings"/></svg></span><div><h4 data-i18n="prog.p2.t"></h4><p data-i18n="prog.p2.d"></p></div></li>
+        <li><time>16:30</time><span class="tl-icon"><svg class="icon"><use href="#i-glasses"/></svg></span><div><h4 data-i18n="prog.p3.t"></h4><p data-i18n="prog.p3.d"></p></div></li>
+        <li><time>18:30</time><span class="tl-icon"><svg class="icon"><use href="#i-dinner"/></svg></span><div><h4 data-i18n="prog.p4.t"></h4><p data-i18n="prog.p4.d"></p></div></li>
+        <li><time>20:30</time><span class="tl-icon"><svg class="icon"><use href="#i-music"/></svg></span><div><h4 data-i18n="prog.p5.t"></h4><p data-i18n="prog.p5.d"></p></div></li>
+      </ol>
+
+      <h3 class="day-label" data-i18n="prog.day2">Sondag · 7 Maart 2027</h3>
+      <ol class="timeline">
+        <li><time>09:00</time><span class="tl-icon"><svg class="icon"><use href="#i-pan"/></svg></span><div><h4 data-i18n="prog.p6.t"></h4><p data-i18n="prog.p6.d"></p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= Venue ================= -->
+  <section class="section" id="venue">
+    <div class="container venue reveal">
+      <div class="venue-main">
+        <p class="eyebrow" data-i18n="venue.eyebrow">Die plek</p>
+        <h2 class="section-title section-title--left">Spitzkop Kampering</h2>
+        <p class="venue-region">Moordenaarskaroo · Karoo</p>
+        <p data-i18n="venue.body"></p>
+        <a class="btn" id="maps-link" href="#" target="_blank" rel="noopener">
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"/></svg>
+          <span data-i18n="venue.map">Maak oop in Google Maps</span>
+        </a>
+      </div>
+      <aside class="card venue-tips">
+        <h3 class="card-title" data-i18n="venue.tips">Vir die pad</h3>
+        <ul class="tick-list">
+          <li data-i18n="venue.tip1"></li>
+          <li data-i18n="venue.tip2"></li>
+          <li data-i18n="venue.tip3"></li>
+          <li data-i18n="venue.tip4"></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= Accommodation ================= -->
+  <section class="section section--band" id="stay">
+    <div class="container reveal">
+      <header class="section-head">
+        <p class="eyebrow" data-i18n="stay.eyebrow">Verblyf</p>
+        <h2 class="section-title" data-i18n="stay.title">Waar slaap jy?</h2>
+        <div class="ornament" aria-hidden="true"><svg><use href="#bloom-sm"/></svg></div>
+        <p class="lead narrow" data-i18n="stay.intro"></p>
+      </header>
+
+      <div class="stay-grid">
+        <article class="card stay-card">
+          <svg class="icon icon--lg" aria-hidden="true"><use href="#i-house"/></svg>
+          <h3 class="card-title" data-i18n="stay.gh.t">Gastehuise naby</h3>
+          <p data-i18n="stay.gh.d"></p>
+          <ul class="placeholder-list">
+            <li data-i18n="stay.gh.p1"></li>
+            <li data-i18n="stay.gh.p2"></li>
+            <li data-i18n="stay.gh.p3"></li>
+          </ul>
+          <p class="stay-meta"><span class="tag" data-i18n="stay.tbc"></span></p>
+          <p class="stay-wa"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="stay.wa"></span></p>
+        </article>
+        <article class="card stay-card">
+          <svg class="icon icon--lg" aria-hidden="true"><use href="#i-belltent"/></svg>
+          <h3 class="card-title" data-i18n="stay.gl.t">Glamping</h3>
+          <p data-i18n="stay.gl.d"></p>
+          <p class="stay-meta"><span class="tag" data-i18n="stay.tbc"></span></p>
+          <p class="stay-wa"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="stay.wa"></span></p>
+        </article>
+        <article class="card stay-card">
+          <svg class="icon icon--lg" aria-hidden="true"><use href="#i-tent"/></svg>
+          <h3 class="card-title" data-i18n="stay.ca.t">Kampeer</h3>
+          <p data-i18n="stay.ca.d"></p>
+          <p class="stay-meta"><span class="tag" data-i18n="stay.tbc"></span></p>
+          <p class="stay-wa"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="stay.wa"></span></p>
+        </article>
+      </div>
+
+      <ol class="steps">
+        <li><span class="step-num">1</span><span data-i18n="stay.s1"></span></li>
+        <li><span class="step-num">2</span><span data-i18n="stay.s2"></span></li>
+        <li><span class="step-num">3</span><span data-i18n="stay.s3"></span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= Dress code ================= -->
+  <section class="section" id="dress">
+    <div class="container reveal">
+      <header class="section-head">
+        <p class="eyebrow" data-i18n="dress.eyebrow">Kleredrag</p>
+        <h2 class="script-title" data-i18n="dress.title">Semi-formeel</h2>
+        <p class="lead narrow" data-i18n="dress.body"></p>
+      </header>
+      <div class="tips-grid">
+        <div class="tip">
+          <svg class="icon icon--lg" aria-hidden="true"><use href="#i-shoe"/></svg>
+          <h3 data-i18n="dress.t1.t"></h3>
+          <p data-i18n="dress.t1.d"></p>
+        </div>
+        <div class="tip">
+          <svg class="icon icon--lg" aria-hidden="true"><use href="#i-jacket"/></svg>
+          <h3 data-i18n="dress.t2.t"></h3>
+          <p data-i18n="dress.t2.d"></p>
+        </div>
+        <div class="tip">
+          <svg class="icon icon--lg" aria-hidden="true"><use href="#i-sun"/></svg>
+          <h3 data-i18n="dress.t3.t"></h3>
+          <p data-i18n="dress.t3.d"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RSVP ================= -->
+  <section class="section section--band rsvp-section" id="rsvp">
+    <svg class="rsvp-corner rsvp-corner--tr" aria-hidden="true"><use href="#corner"/></svg>
+    <svg class="rsvp-corner rsvp-corner--bl" aria-hidden="true"><use href="#corner"/></svg>
+
+    <div class="container rsvp-wrap reveal">
+      <header class="section-head">
+        <p class="eyebrow" data-i18n="rsvp.eyebrow">Kom jy?</p>
+        <h2 class="section-title" data-i18n="rsvp.title">RSVP</h2>
+        <p class="lead" data-i18n="rsvp.intro"></p>
+      </header>
+
+      <form class="card rsvp-form" id="rsvp-form" novalidate>
+        <div class="field">
+          <label for="f-name" data-i18n="f.name">Volle naam</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" maxlength="120" required data-i18n-placeholder="f.name.ph">
+          <p class="field-error" data-error="name" hidden></p>
+        </div>
+
+        <fieldset class="field">
+          <legend data-i18n="f.attending">Sal jy daar wees?</legend>
+          <div class="pill-choice">
+            <label><input type="radio" name="attending" value="yes" required><span data-i18n="f.yes">Ja, ek sal daar wees!</span></label>
+            <label><input type="radio" name="attending" value="no"><span data-i18n="f.no">Ongelukkig nie</span></label>
+          </div>
+          <p class="field-error" data-error="attending" hidden></p>
+        </fieldset>
+
+        <fieldset class="yes-fields" id="rsvp-yes" hidden disabled>
+          <div class="field">
+            <label for="f-adults" data-i18n="f.adults">Aantal volwassenes (jy ingesluit)</label>
+            <select id="f-adults" name="adults">
+              <option>1</option><option>2</option><option>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7</option><option>8</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="f-guests"><span data-i18n="f.guestNames">Name van die ander gaste saam met jou</span> <span class="optional" data-i18n="f.optional">(opsioneel)</span></label>
+            <textarea id="f-guests" name="guestNames" rows="2" maxlength="500" data-i18n-placeholder="f.guestNames.ph"></textarea>
+          </div>
+
+          <fieldset class="field">
+            <legend data-i18n="f.stay">Verblyf</legend>
+            <div class="stay-choice">
+              <label>
+                <input type="radio" name="accommodation" value="guesthouse" required>
+                <span class="stay-option"><svg class="icon" aria-hidden="true"><use href="#i-house"/></svg><span data-i18n="stay.gh.t">Gastehuise naby</span></span>
+              </label>
+              <label>
+                <input type="radio" name="accommodation" value="glamping">
+                <span class="stay-option"><svg class="icon" aria-hidden="true"><use href="#i-belltent"/></svg><span data-i18n="stay.gl.t">Glamping</span></span>
+              </label>
+              <label>
+                <input type="radio" name="accommodation" value="camping">
+                <span class="stay-option"><svg class="icon" aria-hidden="true"><use href="#i-tent"/></svg><span data-i18n="stay.ca.t">Kampeer</span></span>
+              </label>
+            </div>
+            <p class="field-error" data-error="accommodation" hidden></p>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend data-i18n="f.friday">Kom julle na die bring &amp; braai op Vrydagaand?</legend>
+            <p class="field-hint" data-i18n="f.friday.hint"></p>
+            <div class="pill-choice">
+              <label><input type="radio" name="friday" value="yes"><span data-i18n="f.ev.yes">Ja</span></label>
+              <label><input type="radio" name="friday" value="no"><span data-i18n="f.ev.no">Nee</span></label>
+            </div>
+            <p class="field-error" data-error="friday" hidden></p>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend data-i18n="f.sunday">Is julle by die ontbyt op Sondagoggend?</legend>
+            <p class="field-hint" data-i18n="f.sunday.hint"></p>
+            <div class="pill-choice">
+              <label><input type="radio" name="sunday" value="yes"><span data-i18n="f.ev.yes">Ja</span></label>
+              <label><input type="radio" name="sunday" value="no"><span data-i18n="f.ev.no">Nee</span></label>
+            </div>
+            <p class="field-error" data-error="sunday" hidden></p>
+          </fieldset>
+
+          <div class="field">
+            <label for="f-dietary"><span data-i18n="f.dietary">Dieetvereistes</span> <span class="optional" data-i18n="f.optional">(opsioneel)</span></label>
+            <input id="f-dietary" name="dietary" type="text" maxlength="300" data-i18n-placeholder="f.dietary.ph">
+          </div>
+
+          <div class="field">
+            <label for="f-song"><span data-i18n="f.song">Liedjieversoek</span> <span class="optional" data-i18n="f.optional">(opsioneel)</span></label>
+            <input id="f-song" name="song" type="text" maxlength="200" data-i18n-placeholder="f.song.ph">
+          </div>
+        </fieldset>
+
+        <!-- Honeypot: real people never see or fill this -->
+        <div class="hp" aria-hidden="true">
+          <label for="f-website">Website</label>
+          <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <p class="form-status" role="alert" hidden></p>
+        <button type="submit" class="btn btn--solid btn--block" data-i18n="f.submit">Stuur RSVP</button>
+      </form>
+
+      <div class="card rsvp-done" id="rsvp-done" tabindex="-1" hidden>
+        <div class="ornament" aria-hidden="true"><svg><use href="#bloom-sm"/></svg></div>
+        <h3 class="script-title script-title--sm" data-done="title"></h3>
+        <p data-done="desc"></p>
+        <a class="btn btn--solid" data-done="wa" href="#" target="_blank" rel="noopener" hidden>
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chat"/></svg><span></span>
+        </a>
+        <p class="note" data-done="waSoon" hidden></p>
+        <p class="note note--demo" data-done="demo" hidden data-i18n="done.demo"></p>
+        <button type="button" class="link-btn" data-done="again" data-i18n="done.again">Stuur nog 'n RSVP</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section" id="faq">
+    <div class="container narrow reveal">
+      <header class="section-head">
+        <p class="eyebrow" data-i18n="faq.eyebrow">Goed om te weet</p>
+        <h2 class="section-title" data-i18n="faq.title">Vrae</h2>
+      </header>
+      <div class="faq">
+        <details><summary data-i18n="faq.q7"></summary><p data-i18n="faq.a7"></p></details>
+        <details><summary data-i18n="faq.q1"></summary><p data-i18n="faq.a1"></p></details>
+        <details><summary data-i18n="faq.q2"></summary><p data-i18n="faq.a2"></p></details>
+        <details><summary data-i18n="faq.q3"></summary><p data-i18n="faq.a3"></p></details>
+        <details><summary data-i18n="faq.q4"></summary><p data-i18n="faq.a4"></p></details>
+        <details><summary data-i18n="faq.q5"></summary><p data-i18n="faq.a5"></p></details>
+        <details><summary data-i18n="faq.q6"></summary><p data-i18n="faq.a6"></p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= Footer ================= -->
+<footer class="site-footer">
+  <svg class="footer-landscape" aria-hidden="true"><use href="#landscape-plain" width="100%" height="100%"/></svg>
+  <div class="footer-inner">
+    <p class="footer-names">Carla <span data-i18n="hero.en">en</span> Barry</p>
+    <p class="eyebrow">6 · 3 · 2027 &nbsp;·&nbsp; Spitzkop Kampering</p>
+    <p class="footer-small"><a href="#top" data-i18n="footer.top">Terug na bo</a> &nbsp;·&nbsp; <span data-i18n="footer.made">Webwerf deur Noresoft</span></p>
+  </div>
+</footer>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
