@@ -10,8 +10,7 @@ window.WEDDING_CONFIG = {
   // Leave empty to run the form in demo mode (nothing is saved).
   rsvpEndpoint: "https://script.google.com/macros/s/AKfycbw0u_sE4gDx_odZkpb0pdTcXgU4jXe_DDTWmuPOUEHdFWmcIBVvTozVoTVq2PKdMhTJ1A/exec",
 
-  // PLACEHOLDER — confirm the real RSVP deadline with Carla & Barry.
-  rsvpDeadline: { af: "1 Desember 2026", en: "1 December 2026" },
+  rsvpDeadline: { af: "30 Desember 2026", en: "30 December 2026" },
 
   // WhatsApp group invite links per accommodation option (https://chat.whatsapp.com/...).
   // Empty links show a "coming soon" message after RSVP.

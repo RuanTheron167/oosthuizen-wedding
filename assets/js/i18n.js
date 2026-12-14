@@ -62,7 +62,7 @@ window.I18N = {
     "prog.s7.t": "Die bruidspaar se verwelkoming",
     "prog.s7.d": "Dan is dit makietie vir die res van die aand – tot die son opkom…",
     "prog.p6.t": "Totsiens-ontbyt",
-    "prog.p6.d": "Spek, eiers en wors – en stories van gisteraand. R95 per persoon.",
+    "prog.p6.d": "Spek, eiers en wors – en stories van gisteraand.",
 
     "venue.eyebrow": "Die plek",
     "venue.body": "Ons troue vind plaas op Spitzkop Kampering in die hartjie van die Moordenaarskaroo – oop vlaktes, koppies so ver as wat die oog kan sien, en 'n sterrehemel wat jou asem wegslaan.",
@@ -254,7 +254,7 @@ window.I18N = {
     "prog.s7.t": "Welcoming the bride & groom",
     "prog.s7.d": "Then we party for the rest of the night – until the sun comes up…",
     "prog.p6.t": "Farewell breakfast",
-    "prog.p6.d": "Bacon, eggs and wors – plus stories from last night. R95 per person.",
+    "prog.p6.d": "Bacon, eggs and wors – plus stories from last night.",
 
     "venue.eyebrow": "The venue",
     "venue.body": "We're getting married at Spitzkop Kampering in the heart of the Moordenaarskaroo – open plains, koppies as far as the eye can see, and a night sky that will take your breath away.",
