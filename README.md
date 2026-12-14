@@ -2,7 +2,7 @@
 
 **6 March 2027 · Spitzkop Kampering, Moordenaarskaroo**
 
-This is a static site (plain HTML, CSS and JS with no build step) hosted on Vercel's free tier. RSVPs are saved to a Google Sheet owned by `info@noresoft.co.za`.
+This is a static site (plain HTML, CSS and JS with no build step) hosted on Vercel's free tier. RSVPs are saved to the _Oosthuizen Wedding_ Google Sheet in Ruan's Google Drive.
 
 ```
 index.html                  All page markup plus the illustration sprite (proteas, Karoo landscape, riders, icons)
@@ -23,7 +23,7 @@ Then open http://localhost:8000. Until `rsvpEndpoint` is set, the form runs in *
 
 ## Connect RSVPs to Google Sheets (one-time, about 10 minutes)
 
-1. Signed in as **info@noresoft.co.za**, create a Google Sheet named _Carla & Barry RSVPs_.
+1. Signed in to the Google account that owns the Sheet, open (or create) the _Oosthuizen Wedding_ Google Sheet.
 2. Open **Extensions → Apps Script**, delete the sample code and paste in everything from `google-apps-script/Code.gs`.
 3. Optionally add Carla and Barry's email addresses to `NOTIFY_EMAILS` so they get an email for each RSVP.
 4. Select the `setup` function and click **Run**, then approve the permissions. This creates the `RSVPs` tab and the `Opsomming / Summary` tab, which keeps live totals: who's coming, adults, children and people per accommodation option.

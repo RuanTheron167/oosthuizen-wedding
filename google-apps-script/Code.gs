@@ -1,7 +1,7 @@
 /**
  * Carla & Barry — RSVP receiver.
  *
- * Bound to the "Carla & Barry RSVPs" Google Sheet (owned by info@noresoft.co.za).
+ * Bound to the "Oosthuizen Wedding" Google Sheet (Extensions → Apps Script).
  * The website POSTs each RSVP here as JSON; every RSVP becomes one row.
  * Setup steps are in README.md.
  */
