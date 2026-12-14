@@ -151,7 +151,6 @@ p { margin: 0; }
   text-transform: uppercase;
   color: var(--ink-soft);
 }
-.tag--dashed { background: transparent; border: 1px dashed var(--accent); color: var(--accent); margin-top: var(--space-24); }
 
 .link-btn {
   background: none; border: 0; padding: 4px 0; cursor: pointer;

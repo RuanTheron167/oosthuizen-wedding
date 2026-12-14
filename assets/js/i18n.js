@@ -42,7 +42,6 @@ window.I18N = {
 
     "prog.eyebrow": "Die dag",
     "prog.title": "Program",
-    "prog.note": "Voorlopige program – tye kan nog verander",
     "prog.day0": "Vrydag · 5 Maart 2027",
     "prog.p0.t": "Bring & braai",
     "prog.p0.d": "Bring jou eie vleis en drinkgoed – die bykosse is op ons.",
@@ -228,7 +227,6 @@ window.I18N = {
 
     "prog.eyebrow": "The day",
     "prog.title": "Programme",
-    "prog.note": "Provisional programme – times may still change",
     "prog.day0": "Friday · 5 March 2027",
     "prog.p0.t": "Bring & braai",
     "prog.p0.d": "Bring your own meat and drinks – the sides are on us.",
