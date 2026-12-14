@@ -21,7 +21,7 @@ window.WEDDING_CONFIG = {
     camping: ""
   },
 
-  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Spitzkop+Kampering",
+  mapsUrl: "https://www.google.com/maps/place/Spitzkop+Campsite/@-32.8391282,20.8730514,17z/data=!4m6!3m5!1s0x1dd36faeaaaaaaab:0xf08c07cb39931012!8m2!3d-32.8391282!4d20.8730514!16s%2Fg%2F11s3r23b31",
 
   // "Our story" section is built but hidden until Carla signs off on it.
   showStory: false,
