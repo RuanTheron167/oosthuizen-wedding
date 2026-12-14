@@ -544,10 +544,36 @@
             <p class="field-error" data-error="sunday" hidden></p>
           </fieldset>
 
-          <div class="field">
-            <label for="f-dietary"><span data-i18n="f.dietary">Dieetvereistes</span> <span class="optional" data-i18n="f.optional">(opsioneel)</span></label>
-            <input id="f-dietary" name="dietary" type="text" maxlength="300" data-i18n-placeholder="f.dietary.ph">
-          </div>
+          <fieldset class="field">
+            <legend data-i18n="f.diet">Dieet en allergieë</legend>
+            <p class="field-hint" data-i18n="f.diet.hint"></p>
+            <div class="pill-choice">
+              <label><input type="radio" name="hasDiet" value="yes"><span data-i18n="f.ev.yes">Ja</span></label>
+              <label><input type="radio" name="hasDiet" value="no"><span data-i18n="f.diet.none">Nee, ons eet alles</span></label>
+            </div>
+            <p class="field-error" data-error="hasDiet" hidden></p>
+          </fieldset>
+
+          <fieldset class="diet-fields" id="rsvp-diet" hidden disabled>
+            <fieldset class="field">
+              <legend><span data-i18n="f.diet.pref">Dieetvoorkeure</span> <span class="optional" data-i18n="f.diet.pick">(kies al wat van toepassing is)</span></legend>
+              <div class="pill-choice pill-choice--multi">
+                <label><input type="checkbox" name="diet" value="Vegetaries / Vegetarian"><span data-i18n="f.diet.veg">Vegetaries</span></label>
+                <label><input type="checkbox" name="diet" value="Veganisties / Vegan"><span data-i18n="f.diet.vegan">Veganisties</span></label>
+                <label><input type="checkbox" name="diet" value="Pescetaries / Pescatarian"><span data-i18n="f.diet.pesc">Pescetaries</span></label>
+                <label><input type="checkbox" name="diet" value="Glutenvry / Gluten-free"><span data-i18n="f.diet.gluten">Glutenvry</span></label>
+                <label><input type="checkbox" name="diet" value="Suiwelvry / Dairy-free"><span data-i18n="f.diet.dairy">Suiwelvry</span></label>
+                <label><input type="checkbox" name="diet" value="Halaal / Halal"><span data-i18n="f.diet.halal">Halaal</span></label>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="f-allergies" data-i18n="f.allergies">Allergieë en ander besonderhede</label>
+              <p class="field-hint" data-i18n="f.allergies.hint"></p>
+              <textarea id="f-allergies" name="allergies" rows="2" maxlength="130" data-i18n-placeholder="f.allergies.ph"></textarea>
+              <p class="field-error" data-error="diet" hidden></p>
+            </div>
+          </fieldset>
 
           <div class="field">
             <label for="f-song"><span data-i18n="f.song">Liedjieversoek</span> <span class="optional" data-i18n="f.optional">(opsioneel)</span></label>

@@ -110,6 +110,27 @@
   }
   qsa('input[name="attending"]', form).forEach(function (r) { r.addEventListener("change", syncAttending); });
 
+  var dietFields = qs("#rsvp-diet");
+  function syncDiet() {
+    var yes = form.elements.hasDiet.value === "yes";
+    dietFields.hidden = !yes;
+    dietFields.disabled = !yes;
+  }
+  qsa('input[name="hasDiet"]', form).forEach(function (r) { r.addEventListener("change", syncDiet); });
+
+  function checkedDiets() {
+    return qsa('input[name="diet"]:checked', form).map(function (c) { return c.value; });
+  }
+
+  // One line for the Sheet's existing "Dieet / Dietary" column.
+  function dietSummary() {
+    if (form.elements.hasDiet.value !== "yes") return "Geen / None";
+    var parts = checkedDiets();
+    var details = form.elements.allergies.value.trim();
+    if (details) parts.push("Allergieë/besonderhede: " + details);
+    return parts.join(" · ");
+  }
+
   function setError(field, key) {
     if (key) errors[field] = key; else delete errors[field];
     refreshErrors();
@@ -129,6 +150,11 @@
     if (e.target.name === "accommodation") setError("accommodation", null);
     if (e.target.name === "friday") setError("friday", null);
     if (e.target.name === "sunday") setError("sunday", null);
+    if (e.target.name === "hasDiet") setError("hasDiet", null);
+    if (e.target.name === "diet") setError("diet", null);
+  });
+  form.elements.allergies.addEventListener("input", function () {
+    if (errors.diet) setError("diet", null);
   });
 
   function validate() {
@@ -140,11 +166,14 @@
       if (!f.accommodation.value) errors.accommodation = "err.stay";
       if (!f.friday.value) errors.friday = "err.friday";
       if (!f.sunday.value) errors.sunday = "err.sunday";
+      if (!f.hasDiet.value) errors.hasDiet = "err.hasDiet";
+      else if (f.hasDiet.value === "yes" && !checkedDiets().length && !f.allergies.value.trim()) errors.diet = "err.diet";
     }
     refreshErrors();
     var first = Object.keys(errors)[0];
     if (first) {
       var el = first === "name" ? f.name : qs('input[name="' + first + '"]', form);
+      if (first === "diet") el = qs('input[name="diet"]', form);
       el.focus();
       return false;
     }
@@ -159,7 +188,7 @@
       attending: f.attending.value,
       adults: yes ? f.adults.value : "",
       guestNames: yes ? f.guestNames.value.trim() : "",
-      dietary: yes ? f.dietary.value.trim() : "",
+      dietary: yes ? dietSummary() : "",
       song: yes ? f.song.value.trim() : "",
       accommodation: yes ? f.accommodation.value : "",
       friday: yes ? f.friday.value : "",
@@ -244,6 +273,7 @@
     lastResult = null;
     form.reset();
     syncAttending();
+    syncDiet();
     errors = {};
     refreshErrors();
     doneEl.hidden = true;

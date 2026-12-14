@@ -614,7 +614,11 @@ p { margin: 0; }
 .field-error { margin-top: 6px; font-size: 14px; color: #b23a1e; font-weight: 400; }
 
 
-.yes-fields { border: 0; margin: 0; padding: 0; min-width: 0; }
+.yes-fields, .diet-fields { border: 0; margin: 0; padding: 0; min-width: 0; }
+.pill-choice--multi { gap: 8px; }
+.pill-choice--multi span { padding: 9px 18px; }
+.pill-choice--multi input:checked + span::before { content: "\2713\00a0"; }
+.field.has-error textarea { border-color: #b23a1e; }
 
 /* radio pills */
 .pill-choice { display: flex; gap: 10px; flex-wrap: wrap; }
