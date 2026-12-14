@@ -69,7 +69,7 @@
     qs("#story").hidden = false;
     qsa('[data-feature="story"]').forEach(function (el) { el.hidden = false; });
   }
-  qs("#maps-link").href = C.mapsUrl;
+  qsa("#maps-link, [data-maps-link]").forEach(function (a) { a.href = C.mapsUrl; });
 
   /* ---------------- Countdown ---------------- */
   var target = new Date(C.weddingDate).getTime();
