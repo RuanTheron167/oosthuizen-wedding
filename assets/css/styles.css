@@ -681,6 +681,15 @@ p { margin: 0; }
 }
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq details p { padding: 0 0 24px; color: var(--ink-soft); max-width: 600px; }
+.faq details p.faq-lead { padding-bottom: 12px; }
+.price-list { margin: 4px 0 20px; max-width: 360px; }
+.price-list div {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
+  padding: 8px 0; border-bottom: 1px dotted var(--line);
+}
+.price-list div:first-child { border-top: 1px dotted var(--line); }
+.price-list dt { color: var(--ink-soft); }
+.price-list dd { margin: 0; font-family: var(--font-serif); font-size: 20px; color: var(--accent-deep); }
 
 /* ---------- Footer ---------- */
 .site-footer { position: relative; background: #f1e4d2; text-align: center; }
