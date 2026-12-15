@@ -421,7 +421,6 @@
             </li>
           </ul>
           <p class="stay-meta"><span class="tag" data-i18n="stay.tbc"></span></p>
-          <p class="stay-wa"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="stay.wa"></span></p>
         </article>
         <article class="card stay-card">
           <svg class="icon icon--lg" aria-hidden="true"><use href="#i-belltent"/></svg>
@@ -434,7 +433,6 @@
             <div><dt data-i18n="stay.gl.canvas"></dt><dd>R2 200</dd></div>
           </dl>
           <p class="stay-note" data-i18n="stay.gl.note"></p>
-          <p class="stay-wa stay-wa--push"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="stay.wa"></span></p>
         </article>
         <article class="card stay-card">
           <svg class="icon icon--lg" aria-hidden="true"><use href="#i-tent"/></svg>
@@ -443,15 +441,8 @@
           <a class="place-link place-link--venue" data-maps-link href="#" target="_blank" rel="noopener"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"/></svg><span data-i18n="stay.dirVenue"></span></a>
           <h4 class="stay-subtitle" data-i18n="stay.ca.noteT"></h4>
           <p class="stay-note" data-i18n="stay.ca.note"></p>
-          <p class="stay-wa stay-wa--push"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="stay.wa"></span></p>
         </article>
       </div>
-
-      <ol class="steps">
-        <li><span class="step-num">1</span><span data-i18n="stay.s1"></span></li>
-        <li><span class="step-num">2</span><span data-i18n="stay.s2"></span></li>
-        <li><span class="step-num">3</span><span data-i18n="stay.s3"></span></li>
-      </ol>
     </div>
   </section>
 
@@ -542,6 +533,21 @@
               </label>
             </div>
             <p class="field-error" data-error="accommodation" hidden></p>
+            <div class="wa-invite" id="rsvp-wa" hidden>
+              <p data-i18n="f.wa.text"></p>
+              <a class="btn" href="#" target="_blank" rel="noopener" data-wa="link"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="f.wa.join"></span></a>
+              <p class="note" data-wa="soon" data-i18n="done.waSoon"></p>
+            </div>
+          </fieldset>
+
+          <fieldset class="field" id="rsvp-tent" hidden>
+            <legend data-i18n="f.tent">Watter tent wil julle huur?</legend>
+            <p class="field-hint" data-i18n="stay.gl.note"></p>
+            <div class="pill-choice">
+              <label><input type="radio" name="tent" value="bell"><span><span data-i18n="stay.gl.bell">Bell-tent</span> · R3 600</span></label>
+              <label><input type="radio" name="tent" value="canvas"><span><span data-i18n="stay.gl.canvas">Canvas-tent</span> · R2 200</span></label>
+            </div>
+            <p class="field-error" data-error="tent" hidden></p>
           </fieldset>
 
           <fieldset class="field">
@@ -564,36 +570,11 @@
             <p class="field-error" data-error="sunday" hidden></p>
           </fieldset>
 
-          <fieldset class="field">
-            <legend data-i18n="f.diet">Dieet en allergieë</legend>
-            <p class="field-hint" data-i18n="f.diet.hint"></p>
-            <div class="pill-choice">
-              <label><input type="radio" name="hasDiet" value="yes"><span data-i18n="f.ev.yes">Ja</span></label>
-              <label><input type="radio" name="hasDiet" value="no"><span data-i18n="f.diet.none">Nee, ons eet alles</span></label>
-            </div>
-            <p class="field-error" data-error="hasDiet" hidden></p>
-          </fieldset>
-
-          <fieldset class="diet-fields" id="rsvp-diet" hidden disabled>
-            <fieldset class="field">
-              <legend><span data-i18n="f.diet.pref">Dieetvoorkeure</span> <span class="optional" data-i18n="f.diet.pick">(kies al wat van toepassing is)</span></legend>
-              <div class="pill-choice pill-choice--multi">
-                <label><input type="checkbox" name="diet" value="Vegetaries / Vegetarian"><span data-i18n="f.diet.veg">Vegetaries</span></label>
-                <label><input type="checkbox" name="diet" value="Veganisties / Vegan"><span data-i18n="f.diet.vegan">Veganisties</span></label>
-                <label><input type="checkbox" name="diet" value="Pescetaries / Pescatarian"><span data-i18n="f.diet.pesc">Pescetaries</span></label>
-                <label><input type="checkbox" name="diet" value="Glutenvry / Gluten-free"><span data-i18n="f.diet.gluten">Glutenvry</span></label>
-                <label><input type="checkbox" name="diet" value="Suiwelvry / Dairy-free"><span data-i18n="f.diet.dairy">Suiwelvry</span></label>
-                <label><input type="checkbox" name="diet" value="Halaal / Halal"><span data-i18n="f.diet.halal">Halaal</span></label>
-              </div>
-            </fieldset>
-
-            <div class="field">
-              <label for="f-allergies" data-i18n="f.allergies">Allergieë en ander besonderhede</label>
-              <p class="field-hint" data-i18n="f.allergies.hint"></p>
-              <textarea id="f-allergies" name="allergies" rows="2" maxlength="130" data-i18n-placeholder="f.allergies.ph"></textarea>
-              <p class="field-error" data-error="diet" hidden></p>
-            </div>
-          </fieldset>
+          <div class="field">
+            <label for="f-dietary"><span data-i18n="f.diet">Dieet en allergieë</span> <span class="optional" data-i18n="f.optional">(opsioneel)</span></label>
+            <p class="field-hint" id="f-dietary-hint" data-i18n="f.diet.hint"></p>
+            <textarea id="f-dietary" name="dietary" rows="3" maxlength="300" aria-describedby="f-dietary-hint" data-i18n-placeholder="f.diet.ph"></textarea>
+          </div>
 
           <div class="field">
             <label for="f-song"><span data-i18n="f.song">Liedjieversoek</span> <span class="optional" data-i18n="f.optional">(opsioneel)</span></label>

@@ -5,7 +5,6 @@
   var T = window.I18N;
   var LANG_KEY = "cb-lang";
   var RSVP_KEY = "cb-rsvp";
-  var STAY_KEYS = { guesthouse: "stay.gh.t", glamping: "stay.gl.t", camping: "stay.ca.t" };
 
   var qs = function (sel, root) { return (root || document).querySelector(sel); };
   var qsa = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
@@ -110,26 +109,19 @@
   }
   qsa('input[name="attending"]', form).forEach(function (r) { r.addEventListener("change", syncAttending); });
 
-  var dietFields = qs("#rsvp-diet");
-  function syncDiet() {
-    var yes = form.elements.hasDiet.value === "yes";
-    dietFields.hidden = !yes;
-    dietFields.disabled = !yes;
+  // Follow-ups per stay: guesthouse gets the WhatsApp group, glamping picks a tent.
+  var tentField = qs("#rsvp-tent");
+  var waInvite = qs("#rsvp-wa");
+  function syncStay() {
+    var link = C.guesthouseWhatsapp;
+    var a = qs('[data-wa="link"]', waInvite);
+    waInvite.hidden = form.elements.accommodation.value !== "guesthouse";
+    a.hidden = !link;
+    if (link) a.href = link;
+    qs('[data-wa="soon"]', waInvite).hidden = !!link;
+    tentField.hidden = form.elements.accommodation.value !== "glamping";
   }
-  qsa('input[name="hasDiet"]', form).forEach(function (r) { r.addEventListener("change", syncDiet); });
-
-  function checkedDiets() {
-    return qsa('input[name="diet"]:checked', form).map(function (c) { return c.value; });
-  }
-
-  // One line for the Sheet's existing "Dieet / Dietary" column.
-  function dietSummary() {
-    if (form.elements.hasDiet.value !== "yes") return "Geen / None";
-    var parts = checkedDiets();
-    var details = form.elements.allergies.value.trim();
-    if (details) parts.push("Allergieë/besonderhede: " + details);
-    return parts.join(" · ");
-  }
+  qsa('input[name="accommodation"]', form).forEach(function (r) { r.addEventListener("change", syncStay); });
 
   function setError(field, key) {
     if (key) errors[field] = key; else delete errors[field];
@@ -147,14 +139,10 @@
   form.elements.name.addEventListener("input", function () { if (errors.name) setError("name", null); });
   form.addEventListener("change", function (e) {
     if (e.target.name === "attending") setError("attending", null);
-    if (e.target.name === "accommodation") setError("accommodation", null);
+    if (e.target.name === "accommodation") { setError("accommodation", null); setError("tent", null); }
+    if (e.target.name === "tent") setError("tent", null);
     if (e.target.name === "friday") setError("friday", null);
     if (e.target.name === "sunday") setError("sunday", null);
-    if (e.target.name === "hasDiet") setError("hasDiet", null);
-    if (e.target.name === "diet") setError("diet", null);
-  });
-  form.elements.allergies.addEventListener("input", function () {
-    if (errors.diet) setError("diet", null);
   });
 
   function validate() {
@@ -164,16 +152,14 @@
     if (!f.attending.value) errors.attending = "err.attending";
     else if (f.attending.value === "yes") {
       if (!f.accommodation.value) errors.accommodation = "err.stay";
+      else if (f.accommodation.value === "glamping" && !f.tent.value) errors.tent = "err.tent";
       if (!f.friday.value) errors.friday = "err.friday";
       if (!f.sunday.value) errors.sunday = "err.sunday";
-      if (!f.hasDiet.value) errors.hasDiet = "err.hasDiet";
-      else if (f.hasDiet.value === "yes" && !checkedDiets().length && !f.allergies.value.trim()) errors.diet = "err.diet";
     }
     refreshErrors();
     var first = Object.keys(errors)[0];
     if (first) {
       var el = first === "name" ? f.name : qs('input[name="' + first + '"]', form);
-      if (first === "diet") el = qs('input[name="diet"]', form);
       el.focus();
       return false;
     }
@@ -188,9 +174,10 @@
       attending: f.attending.value,
       adults: yes ? f.adults.value : "",
       guestNames: yes ? f.guestNames.value.trim() : "",
-      dietary: yes ? dietSummary() : "",
+      dietary: yes ? f.dietary.value.trim() : "",
       song: yes ? f.song.value.trim() : "",
       accommodation: yes ? f.accommodation.value : "",
+      tent: yes && f.accommodation.value === "glamping" ? f.tent.value : "",
       friday: yes ? f.friday.value : "",
       sunday: yes ? f.sunday.value : "",
       lang: lang,
@@ -244,19 +231,20 @@
     var yes = r.attending === "yes";
     var name = firstName(r.name);
     qs('[data-done="title"]', doneEl).textContent = t(yes ? "done.yes.t" : "done.no.t", { name: name });
-    qs('[data-done="desc"]', doneEl).textContent = t(yes ? "done.yes.d" : "done.no.d");
+
+    var guesthouse = yes && r.accommodation === "guesthouse";
+    var link = guesthouse ? C.guesthouseWhatsapp : "";
+    qs('[data-done="desc"]', doneEl).textContent = t(!yes ? "done.no.d" : link ? "done.yes.wa" : "done.yes.d");
 
     var wa = qs('[data-done="wa"]', doneEl);
     var soon = qs('[data-done="waSoon"]', doneEl);
-    var link = yes ? C.whatsapp[r.accommodation] : "";
-    var stay = yes ? t(STAY_KEYS[r.accommodation]) : "";
     wa.hidden = !link;
-    soon.hidden = !(yes && !link);
     if (link) {
       wa.href = link;
-      qs("span", wa).textContent = t("done.wa", { stay: stay });
+      qs("span", wa).textContent = t("f.wa.join");
     }
-    if (yes && !link) soon.textContent = t("done.waSoon", { stay: stay });
+    soon.hidden = !guesthouse || !!link;
+    soon.textContent = t("done.waSoon");
     qs('[data-done="demo"]', doneEl).hidden = !r.demo;
   }
 
@@ -273,7 +261,7 @@
     lastResult = null;
     form.reset();
     syncAttending();
-    syncDiet();
+    syncStay();
     errors = {};
     refreshErrors();
     doneEl.hidden = true;

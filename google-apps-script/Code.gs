@@ -26,6 +26,7 @@ const HEADERS = [
   "Taal / Language",
   "Vrydag braai / Friday braai",
   "Sondag ontbyt / Sunday breakfast",
+  "Glamping-tent / Glamping tent",
 ];
 
 const YES = "Ja / Yes";
@@ -34,6 +35,10 @@ const STAY_LABELS = {
   guesthouse: "Gastehuis / Guesthouse",
   glamping: "Glamping",
   camping: "Kampeer / Camping",
+};
+const TENT_LABELS = {
+  bell: "Bell-tent / Bell tent",
+  canvas: "Canvas-tent / Canvas tent",
 };
 
 function doPost(e) {
@@ -67,6 +72,9 @@ function doPost(e) {
       data.lang === "en" ? "EN" : "AF",
       yes ? yesNo(data.friday) : "",
       yes ? yesNo(data.sunday) : "",
+      yes && data.accommodation === "glamping"
+        ? TENT_LABELS[data.tent] || ""
+        : "",
     ];
 
     getSheet().appendRow(row);
@@ -166,10 +174,19 @@ function setup() {
       "F2:F)",
   ]);
 
+  rows.push(["", ""]);
+  rows.push(["Glamping-tente (RSVPs) / Glamping tents (RSVPs)", ""]);
+  const tentHeading = rows.length;
+  Object.keys(TENT_LABELS).forEach(function (key) {
+    const label = TENT_LABELS[key];
+    rows.push([label, "=COUNTIF(" + r + 'M2:M,"' + label + '")']);
+  });
+
   summary.getRange(1, 1, rows.length, 2).setValues(rows);
   summary.getRange("A1").setFontWeight("bold");
   summary.getRange("A9").setFontWeight("bold");
   summary.getRange("A14").setFontWeight("bold");
+  summary.getRange("A" + tentHeading).setFontWeight("bold");
   summary.setColumnWidth(1, 340);
 }
 

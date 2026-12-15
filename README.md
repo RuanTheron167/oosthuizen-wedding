@@ -51,7 +51,7 @@ Use either of these:
 
 | What                                                                 | Where                                                            |
 | -------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| Three WhatsApp group invite links                                    | `config.js` → `whatsapp`                                         |
+| Guesthouse WhatsApp group invite link                                | `config.js` → `guesthouseWhatsapp`                               |
 | RSVP deadline (currently **1 December 2026**, a placeholder)         | `config.js` → `rsvpDeadline`                                     |
 | Guesthouse names, distances and prices; glamping and camping details | `i18n.js` → `stay.*` keys                                        |
 | Final programme (the current times are a demo)                       | `index.html` (times) and `i18n.js` → `prog.*`                    |

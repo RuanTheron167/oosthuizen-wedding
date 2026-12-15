@@ -12,13 +12,9 @@ window.WEDDING_CONFIG = {
 
   rsvpDeadline: { af: "30 Desember 2026", en: "30 December 2026" },
 
-  // WhatsApp group invite links per accommodation option (https://chat.whatsapp.com/...).
-  // Empty links show a "coming soon" message after RSVP.
-  whatsapp: {
-    guesthouse: "",
-    glamping: "",
-    camping: ""
-  },
+  // Invite link for the guesthouse WhatsApp group (https://chat.whatsapp.com/...).
+  // Only guests who choose a guesthouse see it. While empty, they see a "link to follow" note.
+  guesthouseWhatsapp: "",
 
   mapsUrl: "https://www.google.com/maps/place/Spitzkop+Campsite/@-32.8391282,20.8730514,17z/data=!4m6!3m5!1s0x1dd36faeaaaaaaab:0xf08c07cb39931012!8m2!3d-32.8391282!4d20.8730514!16s%2Fg%2F11s3r23b31",
 
