@@ -4,7 +4,7 @@
  */
 window.WEDDING_CONFIG = {
   // Ceremony start (South African time, UTC+2). Drives the countdown.
-  weddingDate: "2027-03-06T15:30:00+02:00",
+  weddingDate: "2027-03-06T15:00:00+02:00",
 
   // Google Apps Script web-app URL that writes RSVPs to the Google Sheet.
   // Leave empty to run the form in demo mode (nothing is saved).
