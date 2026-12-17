@@ -32,6 +32,7 @@
     qsa("[data-i18n]").forEach(function (el) { el.textContent = t(el.dataset.i18n); });
     qsa("[data-i18n-placeholder]").forEach(function (el) { el.placeholder = t(el.dataset.i18nPlaceholder); });
     qsa("[data-i18n-aria]").forEach(function (el) { el.setAttribute("aria-label", t(el.dataset.i18nAria)); });
+    qsa("[data-i18n-alt]").forEach(function (el) { el.alt = t(el.dataset.i18nAlt); });
     qsa(".lang-toggle button").forEach(function (b) {
       b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
     });

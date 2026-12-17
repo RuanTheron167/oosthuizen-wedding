@@ -159,8 +159,7 @@
     </symbol>
 
     <!-- Karoo landscape (line art): koppies, ground, track, windmill and bossies.
-         The hero version masks a gap in the lines where the riders drawing
-         stands; the footer version has no riders, so it has no gap. -->
+         The lines have a masked gap where the riders drawing stands. -->
       <linearGradient id="ridge-gap" gradientUnits="userSpaceOnUse" x1="580" x2="860" y1="0" y2="0">
         <stop offset="0" stop-color="#fff"/><stop offset="0.25" stop-color="#000"/>
         <stop offset="0.75" stop-color="#000"/><stop offset="1" stop-color="#fff"/>
@@ -203,10 +202,6 @@
     </g>
     <symbol id="landscape" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice">
       <use href="#land-lines" mask="url(#ridge-mask)"/>
-      <use href="#land-props"/>
-    </symbol>
-    <symbol id="landscape-plain" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice">
-      <use href="#land-lines"/>
       <use href="#land-props"/>
     </symbol>
 
@@ -649,7 +644,11 @@
 
 <!-- ================= Footer ================= -->
 <footer class="site-footer">
-  <svg class="footer-landscape" aria-hidden="true"><use href="#landscape-plain" width="100%" height="100%"/></svg>
+  <!-- The photo's sky is extended upwards into the page colour, so it has no top edge. -->
+  <img class="footer-photo" src="assets/carla-barry-karoo.webp"
+       srcset="assets/carla-barry-karoo-1200.webp 1200w, assets/carla-barry-karoo.webp 2000w"
+       sizes="(max-width: 900px) 150vw, 100vw" width="2000" height="1650" loading="lazy" decoding="async"
+       alt="Carla en Barry lag hand aan hand in die Karoo, arms in die lug" data-i18n-alt="footer.photoAlt">
   <div class="footer-inner">
     <p class="footer-names">Carla <span data-i18n="hero.en">en</span> Barry</p>
     <p class="eyebrow">6 · 3 · 2027 &nbsp;·&nbsp; Spitzkop Kampering</p>

@@ -697,9 +697,21 @@ p { margin: 0; }
 .price-list dd { margin: 0; font-family: var(--font-serif); font-size: 20px; color: var(--accent-deep); }
 
 /* ---------- Footer ---------- */
-.site-footer { position: relative; background: #f1e4d2; text-align: center; }
-.footer-landscape { width: 100%; height: clamp(140px, 18vw, 240px); background: var(--canvas); }
-.footer-inner { padding: 8px 24px 48px; }
+/* Closing photo: text sits in the open sky, left of the couple on wide screens
+   and above them on narrow ones. */
+.site-footer { position: relative; margin-top: -60px; text-align: center; overflow: hidden; }
+.footer-photo {
+  display: block; width: 100%; height: min(70vw, 1200px);
+  object-fit: cover; object-position: 50% 0;
+}
+.footer-inner { position: absolute; left: 3%; top: min(46vw, 900px); width: 34%; }
+.footer-inner .footer-names { font-size: clamp(40px, 4.4vw, 72px); white-space: nowrap; }
+@media (max-width: 900px) {
+  .site-footer { display: flex; flex-direction: column-reverse; margin-top: 0; }
+  .footer-inner { position: relative; z-index: 1; left: auto; top: auto; width: auto; padding: 0 24px; }
+  .footer-inner .footer-names { font-size: clamp(44px, 7vw, 64px); }
+  .footer-photo { height: auto; aspect-ratio: 100 / 123; object-position: 90% 0; margin-top: calc(-24px - 9vw); }
+}
 .footer-names {
   font-family: var(--font-script); font-size: clamp(44px, 7vw, 64px); line-height: 1.2;
   color: var(--accent-deep);

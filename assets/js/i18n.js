@@ -180,6 +180,7 @@ window.I18N = {
     "faq.a6": "Kontak ons gerus direk – ons of een van ons helpers sal jou help.",
 
     "footer.made": "Webwerf deur Noresoft",
+    "footer.photoAlt": "Carla en Barry lag hand aan hand in die Karoo, arms in die lug",
     "footer.top": "Terug na bo"
   },
 
@@ -359,6 +360,7 @@ window.I18N = {
     "faq.a6": "Please contact us directly – we or one of our helpers will gladly help.",
 
     "footer.made": "Website by Noresoft",
+    "footer.photoAlt": "Carla and Barry laughing hand in hand in the Karoo, arms in the air",
     "footer.top": "Back to top"
   }
 };
